@@ -9,7 +9,7 @@ import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.toRoute
 import com.netpathapp.application.routes.NetWorthProjection
-import com.netpathapp.application.ui.theme.NetPathAppTheme
+import com.netpathapp.application.ui.theme.NetPathTheme
 import dagger.hilt.android.AndroidEntryPoint
 
 @AndroidEntryPoint
@@ -18,7 +18,7 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         setContent {
-            NetPathAppTheme {
+            NetPathTheme {
                 val navController = rememberNavController()
 
                 NavHost(navController = navController, startDestination = NetWorthProjection(50000)) {
